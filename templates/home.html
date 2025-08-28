@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grass AI - Learn with Us</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/home-styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="/">
+                <i class="fas fa-seedling"></i> Grass AI
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#" data-section="chat">
+                            <i class="fas fa-comments"></i> Chat
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-section="transcribe">
+                            <i class="fas fa-microphone"></i> Transcribe
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-section="search">
+                            <i class="fas fa-search"></i> Deep Search
+                        </a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">
+                            <i class="fas fa-home"></i> Landing
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Hero Section (Initially visible) -->
+        <section id="hero-section" class="hero-learn-section">
+            <div class="hero-background-learn"></div>
+            <div class="container h-100">
+                <div class="row h-100 align-items-center justify-content-center">
+                    <div class="col-12 text-center">
+                        <div class="hero-content-learn">
+                            <h1 class="hero-title-learn">
+                                <span class="text-3d-learn" data-text="Learn">Learn</span>
+                                <span class="text-3d-learn glow-learn" data-text="with Us">with Us</span>
+                            </h1>
+                            <p class="hero-subtitle-learn">Ask anything, explore everything</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chat Interface -->
+        <div id="chat-interface" class="chat-interface">
+            <!-- Chat Messages Container -->
+            <div id="chat-messages" class="chat-messages"></div>
+
+            <!-- Input Container -->
+            <div class="input-container" id="input-container">
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8 col-md-10">
+                            <div class="input-wrapper">
+                                <!-- Left side - Web Search Icon -->
+                                <button class="input-action-btn left" id="web-search-btn" title="Web Search">
+                                    <i class="fas fa-globe"></i>
+                                </button>
+                                
+                                <!-- Center - Input Field -->
+                                <div class="input-field-container">
+                                    <textarea id="message-input" 
+                                              class="message-input" 
+                                              placeholder="Type your message here..."
+                                              rows="1"></textarea>
+                                    
+                                    <!-- File Upload Preview -->
+                                    <div id="file-preview" class="file-preview" style="display: none;">
+                                        <div class="file-preview-content">
+                                            <img id="preview-image" class="preview-image" style="display: none;" />
+                                            <div id="preview-file" class="preview-file" style="display: none;">
+                                                <i class="fas fa-file"></i>
+                                                <span class="file-name"></span>
+                                            </div>
+                                            <button class="remove-file-btn" id="remove-file-btn">
+                                                <i class="fas fa-times"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Right side - Upload and Send -->
+                                <div class="right-actions">
+                                    <input type="file" id="file-input" accept="image/*,audio/*,.pdf,.txt,.doc,.docx,.mp3,.wav,.ogg,.m4a,.flac,.png,.jpg,.jpeg,.gif,.webp" style="display: none;">
+                                    <button class="input-action-btn" id="upload-btn" title="Upload File">
+                                        <i class="fas fa-paperclip"></i>
+                                    </button>
+                                    <button class="input-action-btn send-btn" id="send-btn" title="Send Message">
+                                        <i class="fas fa-paper-plane"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loading-overlay" class="loading-overlay" style="display: none;">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <p>Processing your request...</p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/script.js"></script>
+    <script src="/home-script.js"></script>
+</body>
+</html>
